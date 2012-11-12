@@ -1,6 +1,6 @@
-Instructions were tested on CentOS 6.3. We assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. Feel free to change it.
+Instructions were tested on CentOS 6.3.
 
-Be careful you have correct access permissions.
+Be careful you have correct access permissions. We assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. Feel free to change it.
 
 Before you start installing check your documentation how to add EPEL repository! For instance:
 
