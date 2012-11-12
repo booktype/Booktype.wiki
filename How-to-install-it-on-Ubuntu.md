@@ -85,13 +85,13 @@ You will need to enter database info in the settings file. Edit mybooktype/myboo
         }
     }
 
-Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/*/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
+Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/9.1/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
 
     local   booktype    booktype                      md5
 
 Restart PostgreSQL server after this.
 
-    sudo service postgresql-8.4 restart
+    sudo service postgresql restart
 
 You can continue now with initialisation.
 
