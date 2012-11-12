@@ -4,7 +4,7 @@ Booktype makes it easier for people and organisations to collate, organise, edit
 
 ## Installation
 
-Booktype can be installed on various Linux distributions and Mac OS X machines.
+Booktype can be installed on various Linux distributions and Mac OS X. There are no native packages at the moment but you can try [Booktype install script](https://github.com/aerkalov/booktype-scrolls/tree/master/scripts/install) or try to do it manually.
 
 * [How to install it on Ubuntu](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-Ubuntu)
 * How to install it on Debian
