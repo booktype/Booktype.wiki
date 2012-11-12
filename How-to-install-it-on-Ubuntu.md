@@ -11,8 +11,7 @@ This example works with Sqlite3 and Python built in web server. This method is n
 ### How to install
 
     # Install needed packages 
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
-                         libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev
+    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev
 
     # Create Python Virtual Environment and install needed Python modules
     virtualenv --distribute mybooktype
@@ -76,9 +75,7 @@ This example works with PostgreSQL and Python built in web server. Version of Po
 ### How to install
 
     # Install needed packages
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
-                         libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev 
-                         postgresql python-psycopg2
+    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev postgresql python-psycopg2
 
     # Create Python Virtual Environment and install needed python modules
     virtualenv --distribute mybooktype
