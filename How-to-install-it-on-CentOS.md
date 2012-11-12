@@ -55,10 +55,10 @@ This example works with PostgreSQL and Python built in web server. Version of Po
 
 ### How to install
 
-    # Install needed packages
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
-                         libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev 
-                         postgresql python-psycopg2
+    # Install needed packages 
+    su -c 'yum -y install python python-devel sqlite git python-virtualenv python-pip'
+    su -c 'yum -y install redis libxml2-devel libxslt-devel libjpeg libjpeg-devel zlib zlib-devel'
+    su -c 'yum -y install postgresql-server postgresql-libs python-psycopg2'
 
     # Create Python Virtual Environment and install needed python modules
     virtualenv --distribute mybooktype
