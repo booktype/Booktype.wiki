@@ -6,6 +6,10 @@ Before you start installing check your documentation how to add EPEL repository!
 
     su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-7.noarch.rpm'
 
+You will also need to install "Development Tools":
+
+    su -c 'yum groupinstall "Development Tools"'
+
 ## Booktype with Sqlite3
 
 This example works with Sqlite3 and Python built in web server. This method is not recommended for production server.
