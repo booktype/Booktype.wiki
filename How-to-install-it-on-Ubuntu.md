@@ -33,7 +33,7 @@ This example works with Sqlite3 and Python built in web server. This method is n
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-### Deploy using built in web server (not recommended)
+### Deploy using built in web server (not recommended but good for testing)
 
     # This has to be done every time you want to start a server
     cd mybooktype
@@ -124,7 +124,7 @@ You can continue now with initialisation.
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-### Deploy using built in web server (not recommended)
+### Deploy using built in web server (not recommended but good for testing)
 
     # This has to be done every time you want to start a server
     cd mybooktype
@@ -136,6 +136,13 @@ You can continue now with initialisation.
     
     # Install needed packages
     sudo apt-get install apache2-mpm-prefork libapache2-mod-wsgi
+
+You need to modify _mybook/booki.wsgi_ file. This will not be needed in version 1.5.4 and more. Be careful and add full path to the _mybooktype/bin/activate_this.py_ file. Add this after the _sys.path.insert_ line:
+
+    activate_this = 'FULL_PATH_TO/mybooktype/bin/activate_this.py' 
+    execfile(activate_this, dict(__file__=activate_this))
+
+Copy configuration file:
 
     # Copy configuration file
     sudo cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
