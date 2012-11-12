@@ -15,10 +15,10 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 
 Only 4 steps:
  
-* Fork sourcefabric/Booktype repository - [how to fork][1].
-* Clone your fork
-* Create new local feature branch - [how to create branch][2]
-* Create pull request with your feature/bugfix - [how to create pull request][3]
+1. Fork sourcefabric/Booktype repository - [how to fork][1].
+2. Clone your fork
+3. Create new local feature branch - [how to create branch][2]
+4. Create pull request with your feature/bugfix - [how to create pull request][3]
 
 ## More info
 
