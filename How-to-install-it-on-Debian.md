@@ -12,7 +12,7 @@ This example works with Sqlite3 and Python built in web server. This method is n
 
     # Install needed packages as root
     apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
-                         redis-server libxml2-dev libxslt-dev
+    apt-get install redis-server libxml2-dev libxslt-dev
 
     # Create Python Virtual Environment and install needed Python modules
     virtualenv --distribute mybooktype
@@ -77,7 +77,7 @@ This example works with PostgreSQL and Python built in web server. Version of Po
 
     # Install needed packages as root 
     apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
-                         redis-server libxml2-dev libxslt-dev postgresql python-psycopg2
+    apt-get install redis-server libxml2-dev libxslt-dev postgresql python-psycopg2
 
     # Create Python Virtual Environment and install needed python modules
     virtualenv --distribute mybooktype
