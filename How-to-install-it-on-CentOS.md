@@ -2,6 +2,10 @@ Instructions were tested on CentOS 6.3. We assume your Python Virtual Environmen
 
 Be careful you have correct access permissions.
 
+Before you start installing check your documentation how to add EPEL repository! For instance:
+
+    su -c 'rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-7.noarch.rpm'
+
 ## Booktype with Sqlite3
 
 This example works with Sqlite3 and Python built in web server. This method is not recommended for production server.
