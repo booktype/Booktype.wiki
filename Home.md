@@ -9,7 +9,7 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 * [How to install it on Ubuntu](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-Ubuntu)
 * [How to install it on Debian](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-Debian)
 * [How to install it on CentOS](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-CentOS)
-* How to install it on Mac OS X
+* [How to Install it on Mac OS X](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-Mac-OS-X)
 
 ## How to contribute
 
