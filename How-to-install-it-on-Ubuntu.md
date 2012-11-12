@@ -1,6 +1,8 @@
 # Ubuntu (10.04/12.04)
 
-Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04.
+Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04. 
+
+Instructions assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. You can change it easily.
 
 ## Booktype with Sqlite3
 
@@ -43,7 +45,7 @@ This example works with Sqlite3 and Python built in web server.
 
 ## Booktype with PostgreSQL
 
-Version of PostgreSQL server depends of your distribution. 
+This example works with PostgreSQL and Python built in web server. Version of PostgreSQL server depends of your distribution. 
 
 ### How to install
 
