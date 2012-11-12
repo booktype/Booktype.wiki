@@ -35,6 +35,7 @@ This example works with Sqlite3 and Python built in web server. This method is n
 
 ### Deploy using built in web server (not recommended)
 
+    # This has to be done every time you want to start a server
     cd mybooktype
     source bin/activate
     source mybook/booki.env
@@ -42,15 +43,20 @@ This example works with Sqlite3 and Python built in web server. This method is n
 
 ### Deploy using Apache (recommended)
     
+    # Install needed packages
     sudo apt-get install apache2-mpm-prefork libapache2-mod-wsgi
 
-    cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
+    # Copy configuration file
+    sudo cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
 
-
+    # Edit configuration file
+    # You need to add name of the server 
     vi /etc/apache2/sites-avilable/booktype
 
+    # Add your new site
     a2ensite booktype
 
+    # Restart Apache server
     service apache2 restart
 
 ## Booktype with PostgreSQL
@@ -111,12 +117,28 @@ You can continue now with initialisation.
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-    # Run server
-    django-admin.py runserver 0.0.0.0:8080
+### Deploy using built in web server (not recommended)
 
-### How to run it again
-
+    # This has to be done every time you want to start a server
     cd mybooktype
     source bin/activate
     source mybook/booki.env
     django-admin.py runserver 0.0.0.0:8080
+
+### Deploy using Apache (recommended)
+    
+    # Install needed packages
+    sudo apt-get install apache2-mpm-prefork libapache2-mod-wsgi
+
+    # Copy configuration file
+    sudo cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
+
+    # Edit configuration file
+    # You need to add name of the server 
+    vi /etc/apache2/sites-avilable/booktype
+
+    # Add your new site
+    a2ensite booktype
+
+    # Restart Apache server
+    service apache2 restart
