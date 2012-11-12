@@ -2,7 +2,7 @@ Instructions were tested on Mac OS X 10.5, 10.6 and 10.8. We assume your Python 
 
 Be careful you have correct access permissions. 
 
-You **MUST** install Homebrew and you MUST install Xcode or Command Line Development Tools.
+You **MUST** install Homebrew and you **MUST** install Xcode or Command Line Development Tools.
 
      http://mxcl.github.com/homebrew/
 
