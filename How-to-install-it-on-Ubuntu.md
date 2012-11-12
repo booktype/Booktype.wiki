@@ -6,7 +6,7 @@ Be careful you have right access permissions.
 
 ## Booktype with Sqlite3
 
-This example works with Sqlite3 and Python built in web server.
+This example works with Sqlite3 and Python built in web server. This method is not recommended for production server.
 
 ### How to install
 
@@ -45,7 +45,7 @@ This example works with Sqlite3 and Python built in web server.
 
 ## Booktype with PostgreSQL
 
-This example works with PostgreSQL and Python built in web server. Version of PostgreSQL server depends of your distribution. 
+This example works with PostgreSQL and Python built in web server. Version of PostgreSQL server depends of your distribution. This method is recommended for production server.
 
 ### How to install
 
