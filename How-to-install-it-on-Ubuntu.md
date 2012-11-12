@@ -1,8 +1,8 @@
 # Ubuntu (10.04/12.04)
 
-Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04. 
+Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04. We assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. Feel free to change it.
 
-Instructions assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. You can change it easily.
+Be careful you have right access permissions.
 
 ## Booktype with Sqlite3
 
