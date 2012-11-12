@@ -33,15 +33,41 @@ This example works with Sqlite3 and Python built in web server. This method is n
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-    # Start server
-    django-admin.py runserver 0.0.0.0:8080
+### Deploy using built in web server (not recommended but good for testing)
 
-### How to run it again
-
+    # This has to be done every time you want to start a server
     cd mybooktype
     source bin/activate
     source mybook/booki.env
     django-admin.py runserver 0.0.0.0:8080
+
+### Deploy using Apache (recommended)
+    
+    # Install needed packages
+    apt-get install apache2-mpm-prefork libapache2-mod-wsgi
+
+You need to modify _mybook/booki.wsgi_ file. This will not be needed in version 1.5.4 and more. Be careful and add full path to the _mybooktype/bin/activate_this.py_ file. Add this after the _sys.path.insert_ line:
+
+    activate_this = 'FULL_PATH_TO/mybooktype/bin/activate_this.py' 
+    execfile(activate_this, dict(__file__=activate_this))
+
+Copy configuration file:
+
+    # Copy configuration file
+    cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
+
+    # User www-data should be the owner
+    chown -R www-data:www-data mybooktype/
+    
+    # Edit configuration file
+    # You need to add name of the server 
+    vi /etc/apache2/sites-avilable/booktype
+
+    # Add your new site
+    a2ensite booktype
+
+    # Restart Apache server
+    service apache2 restart
 
 ## Booktype with PostgreSQL
 
@@ -107,12 +133,38 @@ You can continue now with initialisation.
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-    # Run server
-    django-admin.py runserver 0.0.0.0:8080
+### Deploy using built in web server (not recommended but good for testing)
 
-### How to run it again
-
+    # This has to be done every time you want to start a server
     cd mybooktype
     source bin/activate
     source mybook/booki.env
     django-admin.py runserver 0.0.0.0:8080
+
+### Deploy using Apache (recommended)
+    
+    # Install needed packages
+    apt-get install apache2-mpm-prefork libapache2-mod-wsgi
+
+You need to modify _mybook/booki.wsgi_ file. This will not be needed in version 1.5.4 and more. Be careful and add full path to the _mybooktype/bin/activate_this.py_ file. Add this after the _sys.path.insert_ line:
+
+    activate_this = 'FULL_PATH_TO/mybooktype/bin/activate_this.py' 
+    execfile(activate_this, dict(__file__=activate_this))
+
+Copy configuration file:
+
+    # Copy configuration file
+    cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
+
+    # User www-data should be the owner
+    chown -R www-data:www-data mybooktype/
+    
+    # Edit configuration file
+    # You need to add name of the server 
+    vi /etc/apache2/sites-avilable/booktype
+
+    # Add your new site
+    a2ensite booktype
+
+    # Restart Apache server
+    service apache2 restart
