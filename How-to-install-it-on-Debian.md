@@ -6,12 +6,12 @@ Be careful you have right access permissions.
 
 ## Booktype with Sqlite3
 
-This example works with Sqlite3 and Python built in web server.
+This example works with Sqlite3 and Python built in web server. This method is not recommended for the production server.
 
 ### How to install
 
-    # Install needed packages 
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
+    # Install needed packages as root
+    apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
                          redis-server libxml2-dev libxslt-dev
 
     # Create Python Virtual Environment and install needed Python modules
@@ -45,12 +45,12 @@ This example works with Sqlite3 and Python built in web server.
 
 ## Booktype with PostgreSQL
 
-This example works with PostgreSQL and Python built in web server. Version of PostgreSQL server depends of your distribution. 
+This example works with PostgreSQL and Python built in web server. Version of PostgreSQL server depends of your distribution. This method is recommended for the production server.
 
 ### How to install
 
-    # Install needed packages
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
+    # Install needed packages as root 
+    apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
                          redis-server libxml2-dev libxslt-dev postgresql python-psycopg2
 
     # Create Python Virtual Environment and install needed python modules
@@ -65,11 +65,25 @@ This example works with PostgreSQL and Python built in web server. Version of Po
     # Create Booktype project
     ./Booktype/scripts/createbooki --database postgresql mybook
 
+    # Become PostgreSQL user
+    su - postgres
+
     # Create PostgreSQL user and enter password
-    sudo -u postgres createuser -SDRP booktype
+    createuser -SDRP booktype
 
     # Create PostgreSQL database
-    sudo -u postgres createdb -E utf8 -O booktype booktype
+    createdb -E utf8 -O booktype booktype
+
+    # Exit from being PostgreSQL user
+    exit
+
+Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/8.4/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
+
+    local   booktype    booktype                      md5
+
+Restart PostgreSQL server after this.
+
+    service postgresql restart
 
 You will need to enter database info in the settings file. Edit mybooktype/mybook/settings.py file and put this as database info (you will need to enter username password also).
 
@@ -84,13 +98,6 @@ You will need to enter database info in the settings file. Edit mybooktype/myboo
         }
     }
 
-Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/*/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
-
-    local   booktype    booktype                      md5
-
-Restart PostgreSQL server after this.
-
-    sudo service postgresql-8.4 restart
 
 You can continue now with initialisation.
 
