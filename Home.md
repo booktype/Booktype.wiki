@@ -1,7 +1,41 @@
-Welcome to the Booktype wiki!
+# Welcome to the Booktype wiki!
 
-Booktype demo site
-http://booktype-demo.sourcefabric.org
+Booktype makes it easier for people and organisations to collate, organise, edit and publish books. Delivering frictionlessly to print, Amazon, lulu.com, iBooks and almost any ereader, Booktype facilitates collaborative production processes. No more lost manuscripts, overwritten Word files, awkward wikis or cumbersome CMSes.
 
-Booktype manual
-http://en.flossmanuals.net/booktype/
+## Installation
+
+Booktype can be installed on various Linux distributions and Mac OS X machines.
+
+* How to install it on Ubuntu
+* How to install it on Debian
+* How to install it on CentOS
+* How to install it on Mac OS X
+
+## How to contribute
+
+Only 4 steps:
+ 
+* Fork sourcefabric/Booktype repository - [how to fork][1].
+* Clone your fork
+* Create new local feature branch - [how to create branch][2]
+* Create pull request with your feature/bugfix - [how to create pull request][3]
+
+## More info
+
+* Realtime chat Channel #booktype on irc.freenode.net server
+* http://booktype-demo.sourcefabric.org/ - Booktype demo site
+* http://en.flossmanuals.net/booktype/ - Booktype manual
+* http://dev.sourcefabric.org/browse/BK - Booktype tracker  
+* https://wiki.sourcefabric.org/display/Booktype/Booktype - Booktype wiki
+* http://forum.sourcefabric.org/categories/booktype-support - Booktype support forum
+* http://forum.sourcefabric.org/categories/booktype-development - Booktype development forum
+* http://forum.sourcefabric.org/categories/booktype-documentation -  Booktype documentation forum
+  
+## License
+
+Booktype is licensed under the AGPL license.
+
+
+[1]: https://help.github.com/articles/fork-a-repo
+[2]: http://learn.github.com/p/branching.html
+[3]: https://help.github.com/articles/creating-a-pull-request
