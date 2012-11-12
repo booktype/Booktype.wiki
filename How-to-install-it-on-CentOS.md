@@ -58,13 +58,13 @@ This example works with PostgreSQL and Python built in web server. Version of Po
     # Install needed packages 
     su -c 'yum -y install python python-devel sqlite git python-virtualenv python-pip'
     su -c 'yum -y install redis libxml2-devel libxslt-devel libjpeg libjpeg-devel zlib zlib-devel'
-    su -c 'yum -y install postgresql-server postgresql-libs python-psycopg2'
+    su -c 'yum -y install postgresql-server postgresql-libs postgresql-devel python-psycopg2'
 
     # Create Python Virtual Environment and install needed python modules
     virtualenv --distribute mybooktype
     cd mybooktype
     source bin/activate
-    pip install Django==1.3 South==0.7.5 unidecode lxml PIL
+    pip install Django==1.3 South==0.7.5 unidecode lxml PIL psycopg2
 
     # Fetch Booktype source
     git clone https://github.com/sourcefabric/Booktype.git
@@ -72,11 +72,21 @@ This example works with PostgreSQL and Python built in web server. Version of Po
     # Create Booktype project
     ./Booktype/scripts/createbooki --database postgresql mybook
 
+    # Initialize PostgreSQL. ONLY if you did not have PostgreSQL installed before
+    chkconfig postgresql on
+    service postgresql initdb
+    service postgresql start
+
+    su - postgres
+
     # Create PostgreSQL user and enter password
-    sudo -u postgres createuser -SDRP booktype
+    createuser -SDRP booktype
 
     # Create PostgreSQL database
-    sudo -u postgres createdb -E utf8 -O booktype booktype
+    createdb -E utf8 -O booktype booktype
+
+    # Stop being Postgres user
+    exit
 
 You will need to enter database info in the settings file. Edit mybooktype/mybook/settings.py file and put this as database info (you will need to enter username password also).
 
@@ -86,18 +96,19 @@ You will need to enter database info in the settings file. Edit mybooktype/myboo
             'NAME': 'booktype',                      
             'USER': 'booktype',
             'PASSWORD': 'ENTER PASSWORD HERE',
-            'HOST': 'localhost',
+            'HOST': '',
             'PORT': ''
         }
     }
 
-Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/*/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
+Allow connections to database booktype for user booktype. This can depend of your requirements. Edit 
+/var/lib/pgsql/data/pg_hba.conf file and put this inside.
 
     local   booktype    booktype                      md5
 
 Restart PostgreSQL server after this.
 
-    sudo service postgresql-8.4 restart
+    service postgresql restart
 
 You can continue now with initialisation.
 
