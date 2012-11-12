@@ -56,6 +56,9 @@ Copy configuration file:
     # Copy configuration file
     sudo cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
 
+    # User www-data should be the owner
+    sudo chown -R www-data:www-data mybooktype/
+    
     # Edit configuration file
     # You need to add name of the server 
     vi /etc/apache2/sites-avilable/booktype
@@ -147,6 +150,9 @@ Copy configuration file:
     # Copy configuration file
     sudo cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
 
+    # User www-data should be the owner
+    sudo chown -R www-data:www-data mybooktype/
+    
     # Edit configuration file
     # You need to add name of the server 
     vi /etc/apache2/sites-avilable/booktype
