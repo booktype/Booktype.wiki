@@ -35,6 +35,8 @@ Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04.
 
 ## Booktype with PostgreSQL
 
+Version of PostgreSQL server depends of your distribution. 
+
 ### How to install
 
     # Install needed packages
@@ -73,13 +75,23 @@ You will need to enter database info in the settings file. Edit mybooktype/myboo
         }
     }
 
-You can continue now with 
+Allow connections to database booktype for user booktype. This can depend of your requirements. Edit /etc/postgresql/*/main/pg_hba.conf  (full file name depends of PostgreSQL version) file and put this inside.
+
+    local   booktype    booktype                      md5
+
+Restart PostgreSQL server after this.
+
+    sudo service postgresql-8.4 restart
+
+You can continue now with initialisation.
+
     source mybook/booki.env
     django-admin.py syncdb --noinput
     django-admin.py migrate
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
+    # Run server
     django-admin.py runserver 0.0.0.0:8080
 
 ### How to run it again
