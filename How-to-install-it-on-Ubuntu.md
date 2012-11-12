@@ -33,15 +33,25 @@ This example works with Sqlite3 and Python built in web server. This method is n
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-    # Start server
-    django-admin.py runserver 0.0.0.0:8080
-
-### How to run it again
+### Deploy using built in web server (not recommended)
 
     cd mybooktype
     source bin/activate
     source mybook/booki.env
     django-admin.py runserver 0.0.0.0:8080
+
+### Deploy using Apache (recommended)
+    
+    sudo apt-get install apache2-mpm-prefork libapache2-mod-wsgi
+
+    cp mybooktype/mybook/wsgi.apache /etc/apache2/sites-available/booktype
+
+
+    vi /etc/apache2/sites-avilable/booktype
+
+    a2ensite booktype
+
+    service apache2 restart
 
 ## Booktype with PostgreSQL
 
