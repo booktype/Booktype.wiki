@@ -39,15 +39,35 @@ This example works with Sqlite3 and Python built in web server. This method is n
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-    # Start server
-    django-admin.py runserver 0.0.0.0:8080
+### Deploy using built in web server (not recommended but good for testing)
 
-### How to run it again
-
+    # This has to be done every time you want to start a server
     cd mybooktype
     source bin/activate
     source mybook/booki.env
     django-admin.py runserver 0.0.0.0:8080
+
+### Deploy using Apache (recommended)
+
+    # Install needed packages
+    yum install httpd mod_wsgi
+
+You need to modify _mybook/booki.wsgi_ file. This will not be needed in version 1.5.4 and more. Be careful and add full path to the _mybooktype/bin/activate_this.py_ file. Add this after the _sys.path.insert_ line:
+
+    activate_this = 'FULL_PATH_TO/mybooktype/bin/activate_this.py' 
+    execfile(activate_this, dict(__file__=activate_this))
+
+Include _mybooktype/mybook/wsgi.apache_ file into /etc/httpd/conf/httpd.conf file.
+   
+    # User www-data should be the owner
+    chown -R apache:apache mybooktype/
+    
+    # Edit configuration file
+    # You need to add name of the server and change log path to /var/log/httpd/ 
+    vi /etc/httpd/conf/httpd.conf
+
+    service httpd restart
+
 
 ## Booktype with PostgreSQL
 
