@@ -60,6 +60,19 @@ Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04.
     # Create PostgreSQL database
     sudo -u postgres createdb -E utf8 -O booktype booktype
 
+You will need to enter database info in the settings file. Edit mybooktype/mybook/settings.py file and put this as database info (you will need to enter username password also).
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql_psycopg2',
+            'NAME': 'booktype',                      
+            'USER': 'booktype',
+            'PASSWORD': 'ENTER PASSWORD HERE',
+            'HOST': 'localhost',
+            'PORT': ''
+        }
+    }
+
+You can continue now with 
     source mybook/booki.env
     django-admin.py syncdb --noinput
     django-admin.py migrate
