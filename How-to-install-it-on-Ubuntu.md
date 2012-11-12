@@ -2,7 +2,7 @@
 
 Instructions were tested on Ubuntu 10.04 and Ubuntu 12.04. We assume your Python Virtual Environment is called 'mybooktype' and your Booktype project is called 'mybook'. Feel free to change it.
 
-Be careful you have right access permissions.
+Be careful you have correct access permissions.
 
 ## Booktype with Sqlite3
 
