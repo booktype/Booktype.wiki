@@ -77,6 +77,7 @@ This example works with PostgreSQL and Python built in web server. Version of Po
     service postgresql initdb
     service postgresql start
 
+    # Become postgres user
     su - postgres
 
     # Create PostgreSQL user and enter password
