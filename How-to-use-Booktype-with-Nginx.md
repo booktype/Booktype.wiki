@@ -45,7 +45,7 @@ Let us imagine our Booktype project is installed in _/var/www/mybooktype/mybook/
     sudo chown -R www-data:www-data /var/www/mybooktype/mybook/
 
     # Install needed packages
-    sudo apt-get install nginx python-flup
+    sudo apt-get install nginx
 
     # Copy configuration file
     cp /var/www/mybooktype/mybook/fastcgi.nginx /etc/nginx/sites-available/booktype
