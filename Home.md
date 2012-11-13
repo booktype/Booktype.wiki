@@ -11,6 +11,8 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 * [How to install it on CentOS](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-CentOS)
 * [How to Install it on Mac OS X](https://github.com/sourcefabric/Booktype/wiki/How-to-install-it-on-Mac-OS-X)
 
+* [How to use Booktype with Nginx](https://github.com/sourcefabric/Booktype/wiki/How-to-use-Booktype-with-Nginx) 
+
 ## How to contribute
 
 Only 4 steps:
