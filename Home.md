@@ -24,7 +24,7 @@ Only 4 steps:
 
 ## More info
 
-* Realtime chat Channel #booktype on irc.freenode.net server
+* http://webchat.freenode.net/ - Realtime chat Channel #booktype on irc.freenode.net server
 * http://booktype-demo.sourcefabric.org/ - Booktype demo site
 * http://en.flossmanuals.net/booktype/ - Booktype manual
 * http://dev.sourcefabric.org/browse/BK - Booktype tracker  
