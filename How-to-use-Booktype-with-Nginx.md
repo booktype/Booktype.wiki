@@ -6,13 +6,10 @@ Example commands are for Debian/Ubuntu based system. It is recommended to use Su
 
 # As Gunicorn
 
-Let us imagine our Booktype project is installed in _/var/www/mybooktype/mybook/_ directory. 
-
-    # User www-data should be owner
-    sudo chown -R www-data:www-data /var/www/mybooktype/mybook/
+Let us imagine our Booktype project is installed in _/var/www/mybooktype/mybook/_ directory. This directory should be owned by user who is going to run gunicorn_django process (probably www-data).
 
     # Install needed packages
-    sudo apt-get install nginx gunicorn
+    sudo apt-get install nginx 
 
     # Copy configuration file
     cp /var/www/mybooktype/mybook/gunicorn.nginx /etc/nginx/sites-available/booktype
@@ -30,11 +27,14 @@ Let us imagine our Booktype project is installed in _/var/www/mybooktype/mybook/
     # Activate Python Virtual Environment (IF YOU ARE USING IT)
     source /var/www/mybooktype/bin/activate
 
+    # Install Gunicorn
+    pip install gunicorn
+    
     # Load environment variables
     source /var/www/mybooktype/mybook/booki.env
 
     # Start Gunicorn (Basic example)
-    gunicorn_django -b 127.0.0.1:8080 -w 4
+    gunicorn_django -b 127.0.0.1:8000 -w 4
 
 
 # As FastCGI
@@ -63,8 +63,11 @@ Let us imagine our Booktype project is installed in _/var/www/mybooktype/mybook/
     # Activate Python Virtual Environment (IF YOU ARE USING IT)
     source /var/www/mybooktype/bin/activate
 
+    # Install Flup  (http://www.saddi.com/software/flup/)
+    pip install flup
+
     # Load environment variables
     source /var/www/mybooktype/mybook/booki.env
 
     # Start FastCGI process (Basic example)
-    django-admin.py runfcgi host=127.0.0.1 port=8080 
+    django-admin.py runfcgi host=127.0.0.1 port=8000 
