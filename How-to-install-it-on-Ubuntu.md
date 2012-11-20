@@ -76,7 +76,7 @@ This example works with PostgreSQL and Python built in web server. Version of Po
 ### How to install
 
     # Install needed packages
-    sudo apt-get install python python-dev sqlite3 git-core python-pip python-virtualenv 
+    sudo apt-get install python python-dev git-core python-pip python-virtualenv 
     sudo apt-get install libjpeg-dev zlib1g-dev redis-server libxml2-dev libxslt-dev 
     sudo apt-get install postgresql python-psycopg2
 
