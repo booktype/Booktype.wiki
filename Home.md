@@ -13,6 +13,10 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 
 * [How to use Booktype with Nginx](https://github.com/sourcefabric/Booktype/wiki/How-to-use-Booktype-with-Nginx) 
 
+## Documentation
+
+* [How to translate Booktype interface](https://github.com/sourcefabric/Booktype/wiki/How-to-translate-interface)
+
 ## How to contribute
 
 Only 4 steps:
