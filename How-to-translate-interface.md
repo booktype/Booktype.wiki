@@ -1,6 +1,8 @@
 # Translating Booktype interface
 
-There are two components of Booktype to translate: *lib/booki* and *lib/booktypecontrol*. Booktype is a Django application and all rules for translating other Django applications should apply as well. For more info please check this document https://docs.djangoproject.com/en/1.4/topics/i18n/translation/.
+There are two components of Booktype to translate: *lib/booki* and *lib/booktypecontrol*. 
+
+Booktype is a Django application and all rules for translating other Django applications should apply as well. For more info please check this document https://docs.djangoproject.com/en/1.4/topics/i18n/translation/.
 
 ## Checkout the Booktype repository
 
