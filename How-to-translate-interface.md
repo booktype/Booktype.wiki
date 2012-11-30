@@ -21,6 +21,6 @@
 
 5. Update the header information in the commented part at the top of each file.
 
-6. Load these .po files into (Poedit)[http://www.poedit.net/] and start translating. Enter the team contact information and language into your poedit *Edit -> Preferences and Catalog -> Settings*, they will be added to the file.
+6. Load these .po files into Poedit and start translating. Enter the team contact information and language into your poedit *Edit -> Preferences and Catalog -> Settings*, they will be added to the file.
 
-7. When you save in (Poedit)[http://www.poedit.net/], django.mo files will be compiled. Now 'git add' these .mo files and the .po files, and send a Github pull request to the Booktype team.
+7. When you save in Poedit, django.mo files will be compiled. Now 'git add' these .mo files and the .po files, and send a Github pull request to the Booktype team.
