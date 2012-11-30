@@ -45,4 +45,4 @@ When you save in [Poedit](http://www.poedit.net/), django.mo files will be compi
 
 ## Send changes
 
-Now you can send .po and .mo files to the Booktype team (). If you have Github account you should send pull request to the Booktype team.
+Now you can send .po and .mo files to the Booktype team. If you have Github account you should send pull request to the Booktype team.
