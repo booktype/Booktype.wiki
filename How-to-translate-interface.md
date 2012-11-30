@@ -13,9 +13,11 @@ There are two components of Booktype to translate: *lib/booki* and *lib/booktype
 3. Then in each component directory run the makemessages command (You might have to install a few gettext packages first, before the above command will work), eg for German:
 
      cd Booktype/lib/booki/
+
      django-admin.py makemessages -l de
 
      cd ../../Booktype/lib/booktypecontrol/
+
      django-admin.py makemessages -l de
     
 4. You should end up with two untranslated .po files:
