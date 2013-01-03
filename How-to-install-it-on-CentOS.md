@@ -142,6 +142,9 @@ You can continue now with initialisation.
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
+Initialize redis
+    chkconfig redis on
+    service redis start
 
 ### Deploy using built in web server (not recommended but good for testing)
 
