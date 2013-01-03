@@ -142,7 +142,8 @@ You can continue now with initialisation.
     django-admin.py loaddata documentation_licenses
     django-admin.py createsuperuser
 
-Initialize redis
+Start redis
+
     chkconfig redis on
     service redis start
 
