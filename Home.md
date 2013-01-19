@@ -2,6 +2,10 @@
 
 Booktype makes it easier for people and organisations to collate, organise, edit and publish books. Delivering frictionlessly to print, Amazon, lulu.com, iBooks and almost any ereader, Booktype facilitates collaborative production processes. No more lost manuscripts, overwritten Word files, awkward wikis or cumbersome CMSes. Visit our [Demo site](http://booktype-demo.sourcefabric.org/) if you want to try it for youself.
 
+## Screenshots
+
+[![Profile](http://www.binarni.net/wp-content/images/small_profile.png)](http://www.binarni.net/wp-content/images/profile.png)  [![Books](http://www.binarni.net/wp-content/images/small_books.png)](http://www.binarni.net/wp-content/images/books.png) [![TOC](http://www.binarni.net/wp-content/images/small_toc.png)](http://www.binarni.net/wp-content/images/toc.png) [![Editing](http://www.binarni.net/wp-content/images/small_editing.png)](http://www.binarni.net/wp-content/images/editing.png)  [![Attachments](http://www.binarni.net/wp-content/images/small_attachments.png)](http://www.binarni.net/wp-content/images/attachments.png) 
+
 ## Installation
 
 Booktype can be installed on various Linux distributions and Mac OS X. There are no native packages at the moment but you can try [Booktype install script](https://github.com/aerkalov/booktype-scrolls/tree/master/scripts/install) or try to do it manually. 
