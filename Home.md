@@ -20,6 +20,7 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 ## Documentation
 
 * [Booktype for Authors and Publishers](http://en.flossmanuals.net/booktype/) ([Russian version](http://en.flossmanuals.net/booktype-ru/), [Spanish version](http://en.flossmanuals.net/booktype-es/) )
+* Booktype Forum - [Support](http://forum.sourcefabric.org/categories/booktype-support), [Development](http://forum.sourcefabric.org/categories/booktype-development), [Documentation](http://forum.sourcefabric.org/categories/booktype-documentation)
 * [How to translate Booktype interface](https://github.com/sourcefabric/Booktype/wiki/How-to-translate-interface)
 
 ## Development
