@@ -27,6 +27,7 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 
 * [Booktype Roadmap](https://github.com/sourcefabric/Booktype/wiki/Roadmap)
 * [Project Tracker](http://dev.sourcefabric.org/browse/BK)
+* [Localization of interface](https://github.com/sourcefabric/Booktype/wiki/Booktype-localization)
 
 ## How to contribute
 
