@@ -14,7 +14,6 @@ Booktype can be installed on various Linux distributions and Mac OS X. There are
 * [How to install it on Debian](https://wiki.sourcefabric.org/display/Booktype/How+to+install+it+on+Debian)
 * [How to install it on CentOS](https://wiki.sourcefabric.org/display/Booktype/How+to+install+it+on+CentOS)
 * [How to Install it on Mac OS X](https://wiki.sourcefabric.org/display/Booktype/How+to+Install+it+on+Mac+OS+X)
-
 * [Read the rest of the instructions](https://wiki.sourcefabric.org/display/Booktype/Installing) 
 
 ## Documentation
