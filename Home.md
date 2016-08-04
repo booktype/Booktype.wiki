@@ -4,7 +4,7 @@ Booktype makes it easier for people and organisations to collate, organise, edit
 
 ## Installation
 
-Authors and editors do not need to install anything on their computer to use Booktype, as long as they have an up to date web browser. Booktype is a server-side application which can be installed on various Linux distributions and Mac OS X. Please read [Before you install](http://sourcefabric.booktype.pro/booktype-21-for-authors-and-publishers/before-you-install/) to get started. 
+Authors and editors do not need to install anything on their computer to use Booktype, as long as they have an up to date web browser. Booktype is a server-side application which can be installed on various Linux distributions and Mac OS X. Please read the chapter [Before you install](http://sourcefabric.booktype.pro/booktype-21-for-authors-and-publishers/before-you-install/) to get started. 
 
 ## Documentation
 
@@ -27,13 +27,13 @@ There are only 4 steps for contributing code:
 
 ## More info
 
-* Check the #booktype hashtag on Twitter
-* http://booktype.pro/ - Booktype Pro managed hosting
+* Follow the [#booktype hashtag on Twitter](https://twitter.com/hashtag/Booktype)
+* [Booktype Pro](https://booktype.pro/) managed hosting
   
 ## License
 
 Booktype is licensed under the GNU AGPL license, version 3.
 
 [1]: https://help.github.com/articles/fork-a-repo
-[2]: http://learn.github.com/p/branching.html
+[2]: https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/
 [3]: https://help.github.com/articles/creating-a-pull-request
