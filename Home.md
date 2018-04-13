@@ -4,7 +4,7 @@ Booktype makes it easier for people and organisations to collate, organise, edit
 
 ## Installation
 
-Authors and editors do not need to install anything on their computer to use Booktype, as long as they have an up to date web browser. Booktype is a server-side application which can be installed on various Linux distributions and Mac OS X. Please read the chapter [Before you install](http://sourcefabric.booktype.pro/booktype-21-for-authors-and-publishers/before-you-install/) to get started. 
+Authors and editors do not need to install anything on their computer to use Booktype, as long as they have an up to date web browser. Booktype is a server-side application which can be installed on various Linux distributions and Mac OS X. Please read the chapter [Before you install](http://sourcefabric.booktype.pro/booktype-23-for-authors-and-publishers/before-you-install/) to get started. 
 
 ## Documentation
 
