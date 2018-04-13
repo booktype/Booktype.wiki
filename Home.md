@@ -1,6 +1,6 @@
 # Welcome to the Booktype wiki!
 
-Booktype makes it easier for people and organisations to collate, organise, edit and publish books. Delivering frictionlessly to print, Amazon, iBooks and almost any ereader, Booktype facilitates collaborative production processes. No more lost manuscripts, overwritten Word files, awkward wikis or cumbersome CMSes. Visit our [Omnibook platform](http://omnibook.pro/) to try it for yourself. 
+Booktype makes it easier for people and organisations to collate, organise, edit and publish books. Delivering frictionlessly to print, Amazon, iBooks and almost any ereader, Booktype facilitates collaborative production processes. No more lost manuscripts, overwritten Word files, awkward wikis or cumbersome CMSes. Visit our [Omnibook author community](http://omnibook.pro/) to try it for yourself. 
 
 ## Installation
 
@@ -8,7 +8,7 @@ Authors and editors do not need to install anything on their computer to use Boo
 
 ## Documentation
 
-* The official user manual is [Booktype for Authors and Publishers](http://sourcefabric.booktype.pro/booktype-21-for-authors-and-publishers)
+* The official user manual is [Booktype for Authors and Publishers](http://sourcefabric.booktype.pro/booktype-23-for-authors-and-publishers)
 * There are three Booktype forums - [Support](http://forum.sourcefabric.org/categories/booktype-support), [Development](http://forum.sourcefabric.org/categories/booktype-development), [Documentation](http://forum.sourcefabric.org/categories/booktype-documentation)
 
 ## Development
@@ -21,14 +21,14 @@ Authors and editors do not need to install anything on their computer to use Boo
 There are only 4 steps for contributing code:
  
 1. Fork the sourcefabric/Booktype repository - [how to fork][1].
-2. Clone your fork
+2. Clone your fork to your local machine
 3. Create a new local feature branch - [how to create branch][2]
 4. Create a pull request with your feature/bugfix - [how to create pull request][3]
 
 ## More info
 
-* Follow the [#booktype hashtag on Twitter](https://twitter.com/hashtag/Booktype)
-* [Booktype Pro](https://booktype.pro/) managed hosting
+* Check the [#booktype](https://twitter.com/hashtag/Booktype) hashtag on Twitter or follow us [@Booktypo](https://twitter.com/Booktypo)
+* [Booktype Pro](https://booktype.pro/) managed hosting supports Booktype development
   
 ## License
 
